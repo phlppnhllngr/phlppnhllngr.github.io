@@ -70,8 +70,9 @@ parent: API
   - *is an open source Go backend, consisting of: embedded database (SQLite) with realtime subscriptions, built-in files and users management, convenient Admin dashboard UI, and simple REST-ish API*
   - <https://pocketbase.io/>
   - <https://www.youtube.com/watch?v=Wqy3PBEglXQ>
-  - <https://github.com/pocketbase/pocketbase> <img loading="lazy" src="https://img.shields.io/github/stars/pocketbase/pocketbase?style=flat-square"/>
+  - <https://ganigeorgiev.com/pocketbase/pocketbase> ~~https://github.com/pocketbase/pocketbase~~
   - [YT: Fireship - I built a $5 chat app with Pocketbase & Svelte. Will it scale?](https://www.youtube.com/watch?v=gUYBFDPZ5qk)
+  - <https://pocketcon.dev/>
   - Tools, Extras
     - <https://github.com/benallfree/awesome-pocketbase>
     - <https://github.com/narawira/awesome-pocketbase>
