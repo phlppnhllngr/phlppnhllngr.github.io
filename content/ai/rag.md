@@ -142,8 +142,11 @@ parent: AI
   - <https://github.com/milvus-io/milvus> <img loading="lazy" src="https://img.shields.io/github/stars/milvus-io/milvus?style=flat-square"/>
 - **Postgres**
   - pgvector
-    - <https://github.com/pgvector/pgvector> 
+    - <https://github.com/pgvector/pgvector>
+    - [HN: The case against pgvector, 11/2025](https://news.ycombinator.com/item?id=45798479)
   - pg_search
+   - *One Postgres for your application data, full-text search, vector retrieval, and aggregations. Home of the pg_search extension.* 
+   - <https://github.com/paradedb/paradedb> 
   - PostgresML
     - *Postgres extension that seamlessly combines data storage and machine learning inference within your database*
     - *Run machine learning and AI operations directly within PostgreSQL*
@@ -152,6 +155,13 @@ parent: AI
   - pgai
     - *suite of tools to develop RAG, semantic search, and other AI applications more easily with PostgreSQL*
     - <https://github.com/timescale/pgai>
+   - pgvectorscale
+    - *builds on pgvector with higher performance embedding search and cost-efficient storage for AI applications*
+    - für Hybridsuche zusammen mit *pg_textsearch* nutzen
+    - <https://github.com/timescale/pgvectorscale>
+   - pg_vectorsearch
+    - 12/2026: Alpha 
+    - <https://github.com/timescale/pg_vectorsearch>  
 - **Chroma**
   - <https://github.com/chroma-core/chroma> <img loading="lazy" src="https://img.shields.io/github/stars/chroma-core/chroma?style=flat-square"/>
 - **Qdrant**
@@ -166,3 +176,6 @@ parent: AI
 - **SQLite**
   - sqlite-vec
     - <https://github.com/asg017/sqlite-vec> <img loading="lazy" src="https://img.shields.io/github/stars/asg017/sqlite-vec?style=flat-square"/>
+- **LatticeDB**
+  - *Embedded single-file knowledge graph database with vector search and full-text search for AI/RAG apps* 
+  - <https://github.com/jeffhajewski/latticedb> <img loading="lazy" src="https://img.shields.io/github/stars/jeffhajewski/latticedb?style=flat-square"/>
