@@ -679,6 +679,17 @@ parent: Java
   - <https://github.com/tjake/Jlama> <img loading="lazy" src="https://img.shields.io/github/stars/tjake/Jlama?style=flat-square"/>
 
 
+## Markdown
+- commonmark
+  - <https://github.com/commonmark/commonmark-java>
+  - unterstützt MD-to-HTML 
+- flexmark
+   - <https://github.com/vsch/flexmark-java>
+   - unterstützt HTML-to-MD (mit Jsoup) 
+- **html-to-markdown**
+  - <https://github.com/xberg-io/html-to-markdown/>
+
+
 ## Diverses
 - **javax.measure**
   - JSR-363 (formerly JSR-275)
