@@ -346,6 +346,11 @@ parent: Java
   - closed source, kostenpflichtig
   - <https://docs.aspose.com/pdf/java/>
 - **Apache FOP** -> ./Diverses
+- **GraphCompose**
+  - *Declarative Java engine for structured documents. Automatic layout, pagination, reusable templates and themes. Render print-ready PDF*
+  - *Higher-level than PDFBox: no manual x/y calculations for normal document flow.*
+  - *Lighter than a reporting platform: typed Java, no XML templates or datasource language.* 
+  - <https://github.com/DemchaAV/GraphCompose> 
 
 
 ## DB
