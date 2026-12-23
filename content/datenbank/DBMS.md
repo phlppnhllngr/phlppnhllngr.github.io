@@ -84,7 +84,25 @@ parent: Datenbank
   - RegreSQL
     - *Regression Testing for PostgreSQL Queries*
     - <https://boringsql.com/posts/regresql-testing-queries/>
-    - <https://news.ycombinator.com/item?id=45924619> 
+    - <https://news.ycombinator.com/item?id=45924619>
+  - pgweb
+    - *Cross-platform client for PostgreSQL databases*
+    - [Docker](https://github.com/sosedoff/pgweb/wiki/Installation#docker) 
+    - <https://github.com/sosedoff/pgweb>
+  - pg_textsearch
+    - *extension for BM25 relevance-ranked full-text search* 
+    - <https://github.com/timescale/pg_textsearch>
+  - pgadmin
+    - *Administration, development and monitoring for PostgreSQL. Desktop or server mode, on Windows, macOS, Linux and in containers* 
+    - <https://www.pgadmin.org/> 
+    - <https://github.com/pgadmin-org/pgadmin4>
+  - pgBackRest
+    - *Reliable PostgreSQL Backup & Restore* 
+    - <https://github.com/pgbackrest/pgbackrest>
+  - barman
+    - *Backup and Recovery Manager for PostgreSQL* 
+    - <https://github.com/EnterpriseDB/barman>
+    - <https://news.ycombinator.com/item?id=47948526>
 - **DB2** -> Db2
 
 
