@@ -120,6 +120,20 @@ parent: AI
 - **Zerostack**
   - *Minimal coding agent, inspired by pi and opencode.* 
   - <https://github.com/gi-dellav/zerostack> <img loading="lazy" src="https://img.shields.io/github/stars/gi-dellav/zerostack?style=flat-square"/>
+- **orca**
+  - *lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.* 
+  - <https://github.com/stablyai/orca> <img loading="lazy" src="https://img.shields.io/github/stars/stablyai/orca?style=flat-square"/>
+
+## Aufgabenplanung
+- **Backlog.md**
+  - *tool for managing project collaboration between humans and AI Agents in a git ecosystem*
+  - *Markdown-native Task Manager & Kanban board for any Git repository.* 
+  - <https://github.com/MrLesk/Backlog.md> <img loading="lazy" src="https://img.shields.io/github/stars/MrLesk/Backlog.md?style=flat-square"/>
+  - <https://news.ycombinator.com/item?id=44483530> 
+- **icm-architect**
+  - <https://github.com/RinDig/icm-architect> <img loading="lazy" src="https://img.shields.io/github/stars/RinDig/icm-architect?style=flat-square"/>
+  - *designs any process, idea, or problem into an ICM workspace (folder structure as agent architecture)*
+  - *ICM (Interpretable Context Methodology) replaces orchestration code with structure: numbered folders carry sequencing, hierarchy carries context scoping, plain markdown files carry state*
 
 ## Sandboxing
 - <https://pleasedonotescape.com/>
@@ -137,6 +151,15 @@ parent: AI
   - <https://earendil-works.github.io/gondolin/>
 - **Microsandbox**
   - <https://github.com/superradcompany/microsandbox/>  
+
+## Skills etc
+- **SkillEvaluator**
+  - *framework for evaluating AI agent skills and plugins* 
+  - <https://github.com/NVIDIA/SkillEvaluator>
+- <https://github.com/mattpocock/skills>
+- **claude-mem**
+  - *Every new session, your agent starts from zero. It re-reads the same files, re-asks the same questions, and walks back into mistakes you already fixed together. Claude-Mem runs a second agent beside it that takes notes while it works. The next session starts with a short index of what matters, and pulls in the details only when it needs them. Works with Claude Code, Codex, Cursor, OpenCode and 11 more agents.* 
+  - <https://github.com/thedotmack/claude-mem> <img loading="lazy" src="https://img.shields.io/github/stars/thedotmack/claude-mem?style=flat-square"/>
 
 ## Anderes
 - **Pocket Flow**
@@ -157,3 +180,16 @@ parent: AI
 - **AI Blueprint**
   - *A file-backed, spec-driven AI coding workflow framework for building real software while staying in control.* 
   - <https://github.com/aiblueprinthq/ai-blueprint> <img loading="lazy" src="https://img.shields.io/github/stars/aiblueprinthq/ai-blueprint?style=flat-square"/>
+- **thesysdev/OpenUI**
+  - *framework-agnostic Generative UI framework built around a compact, streaming-first language*
+  - *At the center of OpenUI is OpenUI Lang: a compact, streaming-first language for model-generated UI*
+  - *lets you define components, generate prompt instructions from that component library, and render structured UI as the model streams.*
+  - *for model-generated UI that needs to be both structured and streamable*
+  - *Emit UI incrementally as tokens arrive. Controlled rendering - Restrict output to the components you define and register.*
+  - <https://github.com/thesysdev/openui> <img loading="lazy" src="https://img.shields.io/github/stars/thesysdev/openui?style=flat-square"/>
+- **wandb/OpenUI**
+  - *let's you describe UI using your imagination, then see it rendered live. You can ask for changes and convert HTML to React, Svelte, Web Components, etc. * 
+  - <https://github.com/wandb/openui> <img loading="lazy" src="https://img.shields.io/github/stars/wandb/openui?style=flat-square"/>
+- **Groma.md**
+  - *Your architecture as OKF Markdown in Git, and one C4 map you can walk. Scanned from source, curated by you and your agents.* 
+  - <https://github.com/MrLesk/Groma.md> 
