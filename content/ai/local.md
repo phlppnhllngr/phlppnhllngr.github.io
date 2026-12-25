@@ -1,0 +1,122 @@
+---
+title: Local
+parent: AI
+---
+
+# Local
+- <https://old.reddit.com/r/LocalLLaMA/>
+- <https://osanseviero.github.io/hackerllama/blog/posts/hitchhiker_guide/>
+- **canirun.ai**
+  - *Find out which AI models your machine can actually run.*
+  - <https://www.canirun.ai/>
+  - <https://news.ycombinator.com/item?id=47363754>
+- **llmfit**
+  - *One command to find what runs on your hardware* 
+  - <https://github.com/AlexsJones/llmfit> 
+- **Heretic**
+  - *tool that removes censorship (aka "safety alignment") from transformer-based language models without expensive post-training*
+  - <https://github.com/p-e-w/heretic>
+- **Ollama**
+  - *Get up and running with large language models locally.*
+  - *has a REST API for running and managing models*
+  - <https://ollama.com/library>
+  - *Note: You should have at least 8 GB of RAM available to run the 7B models, 16 GB to run the 13B models, and 32 GB to run the 33B models.*
+  - keine UI (CLI-Tool) => Open WebUI
+  - Default-Kontextlänge ist 2048 -->
+    ```
+    /set parameter num_ctx <value>
+    /save <custom-name>
+    ```
+  - <https://github.com/ollama/ollama> <img loading="lazy" src="https://img.shields.io/github/stars/ollama/ollama?style=flat-square"/>
+  - Diskussion auf Reddit: <https://old.reddit.com/r/LocalLLaMA/comments/1kg20mu/so_why_are_we_shing_on_ollama_again/>
+- **LocalAI**
+  - *free, Open Source OpenAI alternative*
+  - *Drop-in replacement for OpenAI running on consumer-grade hardware. No GPU required.*
+  - *allows to generate Text, Audio, Video, Images. Also with voice cloning capabilities* 
+  - <https://github.com/mudler/LocalAI> <img loading="lazy" src="https://img.shields.io/github/stars/mudler/LocalAI?style=flat-square"/>
+- **Mozilla MemoryCache**
+  - *augments an on-device, personal model with local files saved from the browser*
+  - *a set of scripts and simple tools to augment a local copy of privateGPT*
+  - <https://future.mozilla.org/news/introducing-memorycache/>
+- **Backyard AI**
+  - <https://backyard.ai/desktop>
+- **Msty**
+  - *The easiest way to use local and online AI models*
+  - *RAG: Leverage multiple data sources to build a comprehensive information stack*
+  - *Use any models from Hugging Face, Ollama and Open Router*
+  - <https://msty.app/>
+- **LM Studio**
+  - *Discover, download, and run local LLMs*
+  - *Chat with your local documents* 
+  - <https://lmstudio.ai/>
+- **Jan**
+  - *open-source ChatGPT alternative that runs 100% offline on your computer*
+  - <https://github.com/janhq/jan> <img loading="lazy" src="https://img.shields.io/github/stars/janhq/jan?style=flat-square"/>
+- **Llamafile**
+  - *collapses all the complexity of LLMs down to a single-file executable (called a "llamafile") that runs locally on most computers, with no installation* 
+  - <https://github.com/Mozilla-Ocho/llamafile> <img loading="lazy" src="https://img.shields.io/github/stars/Mozilla-Ocho/llamafile?style=flat-square"/>
+- **ComfyUI**
+  - *will let you design and execute advanced stable diffusion pipelines using a graph/nodes/flowchart based interface* 
+  - <https://github.com/comfyanonymous/ComfyUI>
+- **Stable Diffusion web UI**
+  - <https://github.com/AUTOMATIC1111/stable-diffusion-webui>
+- **Nexa**
+  - *a local on-device inference framework for ONNX and GGML models*
+  - *supports text generation, image generation, vision-language models (VLM), Audio Language Model, auto-speech-recognition (ASR), and text-to-speech (TTS) capabilities* 
+  - <https://github.com/NexaAI/nexa-sdk>
+  - <https://old.reddit.com/r/LocalLLaMA/comments/1hdoplq/omniaudio26b_worlds_fastest_audiolm_for_edge/>
+- **Docker Model Runner**
+  - *Requires: Docker Desktop 4.40 and later*
+  - *For: Docker Desktop for Mac with Apple Silicon or Windows with NVIDIA GPUs*
+  - <https://docs.docker.com/model-runner/> 
+- **llama.cpp**
+  - <https://github.com/ggerganov/llama.cpp>
+  - Bindings
+    - <https://github.com/ggerganov/llama.cpp?tab=readme-ov-file> 
+    - Java: <https://github.com/kherud/java-llama.cpp>
+- **magnitude**
+  - *spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.*
+  - <https://docs.magnitude.dev/introduction>
+  - <https://github.com/magnitudedev/magnitude> <img loading="lazy" src="https://img.shields.io/github/stars/magnitudedev/magnitude?style=flat-square"/>
+- **Strata**
+  - *Big AI models on any consumer hardware* 
+  - <https://github.com/Niko1221/Strata> <img loading="lazy" src="https://img.shields.io/github/stars/Niko1221/Strata?style=flat-square"/>
+
+
+## Small Models
+- **Reame**
+  - *an inference server built for cheap CPU hardware* 
+  - <https://github.com/swellweb/reame>
+  - [Show HN, 07/2026](https://news.ycombinator.com/item?id=48873417)
+- **TeapotLLM**
+  - *small language model optimized to run locally on resource-constrained devices such as smartphones and CPUs.*
+  - *the model and embedding model can fit in ~2GB CPU RAM*
+  - *can perform a variety of tasks, including Question Answering (QnA), Retrieval-Augmented Generation (RAG), and JSON extraction*
+  - <https://huggingface.co/teapotai/teapotllm>
+- **TinyTeapot**
+  - *~77M parameter grounded language model optimized for low-latency, hallucination-resistant question answering and RAG workflows. Building on our prior work, TeapotLLM* 
+  - <https://huggingface.co/teapotai/tinyteapot> 
+- **IBM Granite Nano**
+  - 350 M - 1 Mrd Parameter
+  - <https://huggingface.co/collections/ibm-granite/granite-40-nano-language-models>
+- **MobileLLM**
+  - <https://github.com/facebookresearch/MobileLLM>
+- **MobiLLama**
+  - <https://github.com/mbzuai-oryx/mobillama>
+- **inclusionAI/Ling**
+  - Ling-3.0-tiny 
+    - *MoE model with 7.9B total parameters and only 1.3B activated parameters per token*
+    - <https://huggingface.co/inclusionAI/Ling-3.0-tiny>
+- **MiniCPM**
+  - <https://github.com/OpenBMB/MiniCPM>
+- **IBM Granite Docling**
+  - *end-to-end document conversion VLMs*
+  - *Instead of dumping raw Markdown, both models natively generate DocLang, an open document format* 
+  - <https://old.reddit.com/r/LocalLLaMA/comments/1y9b1yb/ibm_released_granite_docling_v2_500m_2b_apache_20/>
+- **Jeff**
+  - *a 0.8B open "System 1" [decision] model that picks between your options with calibrated probabilities* 
+  - <https://github.com/firelex/jeff> 
+  - <https://news.ycombinator.com/item?id=49883844> 
+- **Strands Decider**
+  - <https://strandsagents.com/blog/introducing-strands-decider-v2/> 
+  - <https://news.ycombinator.com/item?id=49987076> 
