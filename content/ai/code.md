@@ -131,8 +131,17 @@ parent: AI
     - *Give a session a finish line with Session Goals. OpenChamber checks the result after every turn and keeps the agent working until it completes the goal, gets blocked, or reaches the limit you set.*
     - *Open your app beside the conversation with Preview. Point at an element to send the agent its screenshot, styles, position, and browser errors. No more trying to explain "this thing here."*
   - <https://github.com/openchamber/openchamber> <img loading="lazy" src="https://img.shields.io/github/stars/openchamber/openchamber?style=flat-square"/>
+- **FreeHand**
+  - *preset workflows help weaker models but hold frontier ones back. Freehand keeps only one bash tool, a ~200-word prompt, a context the model manages itself, and a meter for context, cost and time, and leaves the rest to the model* 
+  - <https://github.com/microsoft/FreeHand> <img loading="lazy" src="https://img.shields.io/github/stars/microsoft/FreeHand?style=flat-square"/>
+  - <https://old.reddit.com/r/LocalLLaMA/comments/1ydlsv6/freehand_an_interesting_agent_harness_from/> 
 
-## Collab
+
+## Skills, Collab
+- **SkillEvaluator**
+  - *framework for evaluating AI agent skills and plugins* 
+  - <https://github.com/NVIDIA/SkillEvaluator>
+- <https://github.com/mattpocock/skills>
 - **Backlog.md**
   - *tool for managing project collaboration between humans and AI Agents in a git ecosystem*
   - *Markdown-native Task Manager & Kanban board for any Git repository.* 
@@ -146,7 +155,21 @@ parent: AI
   - *Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs.*
   - *An Agent Skill for Claude Code, Codex, Cursor and more.*
   - *Interactive & editable diagramming for AI agents — turn ideas, docs, or codebases into validated HTML visuals*
-  - <https://github.com/tt-a1i/archify> 
+  - <https://github.com/tt-a1i/archify> <img loading="lazy" src="https://img.shields.io/github/stars/btt-a1i/archify>?style=flat-square"/>
+- **plannotator**
+  - *shape, decide, plan, annotate, review, decision inbox, share with team, and send all feedback to agents* 
+  - <https://github.com/backnotprop/plannotator> <img loading="lazy" src="https://img.shields.io/github/stars/backnotprop/plannotator?style=flat-square"/>
+- **claude-mem**
+  - *Every new session, your agent starts from zero. It re-reads the same files, re-asks the same questions, and walks back into mistakes you already fixed together. Claude-Mem runs a second agent beside it that takes notes while it works. The next session starts with a short index of what matters, and pulls in the details only when it needs them. Works with Claude Code, Codex, Cursor, OpenCode and 11 more agents.* 
+  - <https://github.com/thedotmack/claude-mem> <img loading="lazy" src="https://img.shields.io/github/stars/thedotmack/claude-mem?style=flat-square"/>
+- **hindsight**
+  - *Agent Memory That Learns*
+  - *Most agent memory systems focus on recalling conversation history. Hindsight is focused on making agents that learn, not just remember.* 
+  - <https://github.com/hindsightai/hindsight> <img loading="lazy" src="https://img.shields.io/github/stars/hindsightai/hindsight?style=flat-square"/>
+- <https://github.com/cloudflare/security-audit-skill>
+- **diagram-design**
+  - *The agent picks the type, states its plan, and writes one .html file you can open by double-clicking.* 
+  - <https://github.com/cathrynlavery/diagram-design> <img loading="lazy" src="https://img.shields.io/github/stars/cathrynlavery/diagram-design?style=flat-square"/>
 
 
 ## Sandboxing
@@ -171,21 +194,6 @@ parent: AI
 - **mxc**
   - <https://github.com/microsoft/mxc>
   - <https://news.ycombinator.com/item?id=50016489> 
-
-
-## Skills etc
-- **SkillEvaluator**
-  - *framework for evaluating AI agent skills and plugins* 
-  - <https://github.com/NVIDIA/SkillEvaluator>
-- <https://github.com/mattpocock/skills>
-- **claude-mem**
-  - *Every new session, your agent starts from zero. It re-reads the same files, re-asks the same questions, and walks back into mistakes you already fixed together. Claude-Mem runs a second agent beside it that takes notes while it works. The next session starts with a short index of what matters, and pulls in the details only when it needs them. Works with Claude Code, Codex, Cursor, OpenCode and 11 more agents.* 
-  - <https://github.com/thedotmack/claude-mem> <img loading="lazy" src="https://img.shields.io/github/stars/thedotmack/claude-mem?style=flat-square"/>
-- **hindsight**
-  - *Agent Memory That Learns*
-  - *Most agent memory systems focus on recalling conversation history. Hindsight is focused on making agents that learn, not just remember.* 
-  - <https://github.com/hindsightai/hindsight> <img loading="lazy" src="https://img.shields.io/github/stars/hindsightai/hindsight?style=flat-square"/>
-- <https://github.com/cloudflare/security-audit-skill>
 
 
 ## Anderes
