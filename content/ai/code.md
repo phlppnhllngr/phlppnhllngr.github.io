@@ -59,7 +59,8 @@ parent: AI
   - <https://www.anthropic.com/engineering/claude-code-best-practices>
   - <https://github.com/anthropics/claude-plugins-official/tree/main>
   - Installation: Desktop App, CLI oder VSCode-Extension
-  - [HN - Getting good results from Clausde Code, 08/2025](https://news.ycombinator.com/item?id=44836879)
+  - [HN - Getting good results from Claude Code, 08/2025](https://news.ycombinator.com/item?id=44836879)
+  - <https://github.com/shanraisshan/claude-code-best-practice>
   - kein free tier (04/2026)
   - Tools
     - opcode
@@ -67,7 +68,7 @@ parent: AI
       - <https://github.com/getAsterisk/opcode>
     - claude-devtools
       - *inspect session logs, tool calls, token usage, subagents, and context window in a visual UI* 
-      - <https://github.com/matt1398/claude-devtools>  
+      - <https://github.com/matt1398/claude-devtools>
 - **OpenAI Codex**
   - Agent-Plugin für Intellij, VSC, Cursor, Warp 
   - <https://openai.com/codex/>
@@ -123,8 +124,15 @@ parent: AI
 - **orca**
   - *lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.* 
   - <https://github.com/stablyai/orca> <img loading="lazy" src="https://img.shields.io/github/stars/stablyai/orca?style=flat-square"/>
+- **OpenChamber**
+  - *workspace for AI coding agents. Work with one agent or coordinate dozens.*
+  - *What you can do with OpenChamber*
+    - *Let a lead manage part of your project: A lead directs other agents, checks their work and decides what to tackle next.*
+    - *Give a session a finish line with Session Goals. OpenChamber checks the result after every turn and keeps the agent working until it completes the goal, gets blocked, or reaches the limit you set.*
+    - *Open your app beside the conversation with Preview. Point at an element to send the agent its screenshot, styles, position, and browser errors. No more trying to explain "this thing here."*
+  - <https://github.com/openchamber/openchamber> <img loading="lazy" src="https://img.shields.io/github/stars/openchamber/openchamber?style=flat-square"/>
 
-## Aufgabenplanung
+## Collab
 - **Backlog.md**
   - *tool for managing project collaboration between humans and AI Agents in a git ecosystem*
   - *Markdown-native Task Manager & Kanban board for any Git repository.* 
@@ -134,6 +142,12 @@ parent: AI
   - <https://github.com/RinDig/icm-architect> <img loading="lazy" src="https://img.shields.io/github/stars/RinDig/icm-architect?style=flat-square"/>
   - *designs any process, idea, or problem into an ICM workspace (folder structure as agent architecture)*
   - *ICM (Interpretable Context Methodology) replaces orchestration code with structure: numbered folders carry sequencing, hierarchy carries context scoping, plain markdown files carry state*
+- **archify**
+  - *Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs.*
+  - *An Agent Skill for Claude Code, Codex, Cursor and more.*
+  - *Interactive & editable diagramming for AI agents — turn ideas, docs, or codebases into validated HTML visuals*
+  - <https://github.com/tt-a1i/archify> 
+
 
 ## Sandboxing
 - <https://pleasedonotescape.com/>
@@ -150,7 +164,14 @@ parent: AI
 - **Gondolin**
   - <https://earendil-works.github.io/gondolin/>
 - **Microsandbox**
-  - <https://github.com/superradcompany/microsandbox/>  
+  - <https://github.com/superradcompany/microsandbox/>
+- **sandbox-runtime**
+  - *A lightweight sandboxing tool for enforcing filesystem and network restrictions on arbitrary processes at the OS level, without requiring a container.* 
+  - <https://github.com/anthropics/sandbox-runtime>
+- **mxc**
+  - <https://github.com/microsoft/mxc>
+  - <https://news.ycombinator.com/item?id=50016489> 
+
 
 ## Skills etc
 - **SkillEvaluator**
@@ -160,6 +181,12 @@ parent: AI
 - **claude-mem**
   - *Every new session, your agent starts from zero. It re-reads the same files, re-asks the same questions, and walks back into mistakes you already fixed together. Claude-Mem runs a second agent beside it that takes notes while it works. The next session starts with a short index of what matters, and pulls in the details only when it needs them. Works with Claude Code, Codex, Cursor, OpenCode and 11 more agents.* 
   - <https://github.com/thedotmack/claude-mem> <img loading="lazy" src="https://img.shields.io/github/stars/thedotmack/claude-mem?style=flat-square"/>
+- **hindsight**
+  - *Agent Memory That Learns*
+  - *Most agent memory systems focus on recalling conversation history. Hindsight is focused on making agents that learn, not just remember.* 
+  - <https://github.com/hindsightai/hindsight> <img loading="lazy" src="https://img.shields.io/github/stars/hindsightai/hindsight?style=flat-square"/>
+- <https://github.com/cloudflare/security-audit-skill>
+
 
 ## Anderes
 - **Pocket Flow**
